@@ -1,6 +1,6 @@
 # Docs Content
 * [Enterprise Scale For AVS](../blob/main/README.md)
-    * [Getting Started](./../GettingStarted.md)
+    * [Getting Started](./../blob/main/GettingStarted.md)
     * [Raise An Issue](../blob/main/SUPPORT.md)
     * [Code of Conduct](../blob/main/CODE_OF_CONDUCT.md)
 
